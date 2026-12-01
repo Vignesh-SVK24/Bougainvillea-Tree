@@ -37,5 +37,5 @@ function excludeUnusedPublicAssets(): Plugin {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), excludeUnusedPublicAssets()],
-  base: '/Bougainvillea-Tree/',
+  base: process.env.VERCEL ? '/' : '/Bougainvillea-Tree/',
 });

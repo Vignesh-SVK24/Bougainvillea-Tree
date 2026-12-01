@@ -1,0 +1,8 @@
+node_modules
+dist
+originals
+qa_shots
+.agents
+public/bougainvilla video.mp4
+*.log
+*.tsbuildinfo
