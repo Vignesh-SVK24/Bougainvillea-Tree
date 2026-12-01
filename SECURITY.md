@@ -18,13 +18,13 @@ If you discover a security or privacy issue in this static site, please report i
    ```
 
 ## Rolling Back a Release
-This site is a static bundle deployed to GitHub Pages via `.github/workflows/deploy.yml` from `main`. To roll back a bad release:
-1. Identify the last known-good commit on `main` (`git log origin/main --oneline`).
-2. Revert the faulty commit(s) on `main` (`git revert <commit>`) and push so the GitHub Pages workflow redeploys from a clean build (or re-run a prior clean workflow in GitHub Actions).
+This site is a static bundle deployed to the `gh-pages` branch. To roll back a bad release:
+1. Identify the last known-good commit on `gh-pages` (`git log origin/gh-pages --oneline`).
+2. Restore that commit to `gh-pages` or re-build from the last known-good commit on `main` and push to `gh-pages`.
 3. Verify the live site at `https://vignesh-svk24.github.io/Bougainvillea-Tree/` loads without console or CSP errors.
 
 ## Incident Response (Compromised Account or Site)
 1. **Revoke access immediately**: Rotate GitHub passwords, revoke all personal access tokens, SSH keys, and OAuth/GitHub App sessions, and verify 2FA is enabled.
-2. **Audit repository & workflows**: Check `git log` on `main`, `.github/workflows/`, and repository collaborators/deploy keys for unauthorized changes.
-3. **Restore clean state**: Revert any unauthorized commits on `main`, rebuild `dist/` from a verified clean commit, and redeploy via GitHub Pages.
+2. **Audit repository & branches**: Check `git log` on both `main` and `gh-pages`, `.github/workflows/`, and repository collaborators/deploy keys for unauthorized changes.
+3. **Restore clean state**: Revert any unauthorized commits on `main`, rebuild `dist/` from a verified clean commit, and redeploy `gh-pages`.
 4. **Notify affected parties**: If unauthorized content was served, inform site maintainers/administrators and review GitHub audit logs.
