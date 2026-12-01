@@ -164,7 +164,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
       className="pointer-events-none select-none absolute inset-0 z-0"
     >
       {/* Thin woody & botanical border running cleanly outside the 9:16 video window */}
-      <div className="absolute -inset-[6px] sm:-inset-[8px] md:-inset-[10px] [@media(max-height:500px)]:-inset-[5px]">
+      <div className="absolute -inset-[6px] sm:-inset-[8px] md:-inset-[7px] [@media(max-height:500px)]:-inset-[5px]">
         <svg
           viewBox="0 0 562 1000"
           preserveAspectRatio="none"
@@ -194,7 +194,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
       </div>
 
       {/* TOP-LEFT BOUGAINVILLEA CLUSTER (strictly above video window) */}
-      <div className="absolute bottom-[calc(100%+8px)] -left-5 sm:-left-12 md:-left-20 [@media(max-height:500px)]:-left-4 w-[108px] sm:w-[152px] md:w-[188px] [@media(max-height:500px)]:w-[64px]">
+      <div className="absolute bottom-[calc(100%+8px)] md:bottom-[calc(100%+6px)] -left-5 sm:-left-12 md:-left-12 lg:-left-14 [@media(max-height:500px)]:-left-4 w-[108px] sm:w-[152px] md:w-[116px] lg:w-[126px] [@media(max-height:500px)]:w-[64px]">
         <div
           className={swayClass}
           style={
@@ -211,7 +211,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
       </div>
 
       {/* TOP-RIGHT BOUGAINVILLEA CLUSTER (strictly above video window, distinct arrangement) */}
-      <div className="absolute bottom-[calc(100%+8px)] -right-5 sm:-right-12 md:-right-20 [@media(max-height:500px)]:-right-4 w-[108px] sm:w-[152px] md:w-[188px] [@media(max-height:500px)]:w-[64px]">
+      <div className="absolute bottom-[calc(100%+8px)] md:bottom-[calc(100%+6px)] -right-5 sm:-right-12 md:-right-12 lg:-right-14 [@media(max-height:500px)]:-right-4 w-[108px] sm:w-[152px] md:w-[116px] lg:w-[126px] [@media(max-height:500px)]:w-[64px]">
         <div
           className={swayClass}
           style={
@@ -229,7 +229,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
 
       {/* TOP-CENTER BOUGAINVILLEA VINE SWAG (strictly above video window) */}
       <div
-        className={`absolute bottom-[calc(100%+10px)] left-1/2 -translate-x-1/2 w-[150px] sm:w-[210px] md:w-[250px] [@media(max-height:500px)]:hidden ${swayClass}`}
+        className={`absolute bottom-[calc(100%+10px)] md:bottom-[calc(100%+7px)] left-1/2 -translate-x-1/2 w-[150px] sm:w-[210px] md:w-[196px] lg:w-[214px] [@media(max-height:500px)]:hidden ${swayClass}`}
         style={
           {
             transformOrigin: '50% 0%',
@@ -262,7 +262,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
 
       {/* WIDE-SCREEN LEFT & RIGHT BOUGAINVILLEA SPRAYS (strictly outside left/right video edges) */}
       <div
-        className={`hidden md:block [@media(max-height:500px)]:hidden absolute top-1/2 -translate-y-1/2 right-[calc(100%+12px)] w-[132px] lg:w-[164px] ${swayClass}`}
+        className={`hidden md:block [@media(max-height:500px)]:hidden absolute top-1/2 -translate-y-1/2 right-[calc(100%+10px)] w-[110px] lg:w-[132px] ${swayClass}`}
         style={
           {
             transformOrigin: '94% 78%',
@@ -276,7 +276,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
       </div>
 
       <div
-        className={`hidden md:block [@media(max-height:500px)]:hidden absolute top-1/2 -translate-y-1/2 left-[calc(100%+12px)] w-[132px] lg:w-[164px] ${swayClass}`}
+        className={`hidden md:block [@media(max-height:500px)]:hidden absolute top-1/2 -translate-y-1/2 left-[calc(100%+10px)] w-[110px] lg:w-[132px] ${swayClass}`}
         style={
           {
             transformOrigin: '6% 78%',
@@ -291,7 +291,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
 
       {/* BOTTOM-LEFT & BOTTOM-RIGHT BOUGAINVILLEA DETAILS (strictly below video window) */}
       <div
-        className={`absolute top-[calc(100%+8px)] -left-2 sm:-left-6 md:-left-14 [@media(max-height:500px)]:top-[calc(100%+5px)] [@media(max-height:500px)]:-left-5 w-[92px] sm:w-[118px] md:w-[142px] [@media(max-height:500px)]:w-[54px] ${swayClass}`}
+        className={`absolute top-[calc(100%+8px)] md:top-[calc(100%+6px)] -left-2 sm:-left-6 md:-left-9 [@media(max-height:500px)]:top-[calc(100%+5px)] [@media(max-height:500px)]:-left-5 w-[92px] sm:w-[118px] md:w-[104px] lg:w-[112px] [@media(max-height:500px)]:w-[54px] ${swayClass}`}
         style={
           {
             transformOrigin: '25% 95%',
@@ -305,7 +305,7 @@ export const VideoNatureFrame: React.FC<VideoNatureFrameProps> = ({
       </div>
 
       <div
-        className={`absolute top-[calc(100%+8px)] -right-2 sm:-right-6 md:-right-14 [@media(max-height:500px)]:top-[calc(100%+5px)] [@media(max-height:500px)]:-right-5 w-[92px] sm:w-[118px] md:w-[142px] [@media(max-height:500px)]:w-[54px] ${swayClass}`}
+        className={`absolute top-[calc(100%+8px)] md:top-[calc(100%+6px)] -right-2 sm:-right-6 md:-right-9 [@media(max-height:500px)]:top-[calc(100%+5px)] [@media(max-height:500px)]:-right-5 w-[92px] sm:w-[118px] md:w-[104px] lg:w-[112px] [@media(max-height:500px)]:w-[54px] ${swayClass}`}
         style={
           {
             transformOrigin: '75% 95%',

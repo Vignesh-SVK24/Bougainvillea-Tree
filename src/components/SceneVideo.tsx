@@ -91,14 +91,14 @@ export const SceneVideo: React.FC<SceneVideoProps> = ({
       aria-label="Bougainvillea Talking Tree video"
       onPointerMove={wakeControls}
       onTouchStart={wakeControls}
-      className="relative h-[100svh] snap-start flex flex-col items-center justify-between gap-4 px-3 pt-20 pb-4 sm:px-8 sm:pt-24 sm:pb-6 [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:pt-11 [@media(max-height:500px)]:pb-2 overflow-hidden z-20"
+      className="relative h-[100svh] snap-start flex flex-col items-center justify-between gap-4 md:gap-2 px-3 pt-20 pb-4 sm:px-8 sm:pt-24 sm:pb-6 md:pt-20 md:pb-3 [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:pt-11 [@media(max-height:500px)]:pb-2 overflow-hidden z-20"
     >
       {/* Top spacer reserved for upper botanical frame */}
-      <div className="h-2 sm:h-4 [@media(max-height:500px)]:h-1 shrink-0" aria-hidden="true" />
+      <div className="h-2 sm:h-4 md:h-2 [@media(max-height:500px)]:h-1 shrink-0" aria-hidden="true" />
 
       {/* Centered 9:16 portrait video window with original SVG Bougainvillea Frame strictly OUTSIDE */}
       <motion.div
-        className="relative my-auto h-[min(calc(100svh-18.5rem),calc((100vw-2.5rem)*16/9),560px)] max-md:h-[min(calc(100svh-16.5rem),calc((100vw-2.5rem)*16/9))] [@media(max-height:500px)]:h-[min(52svh,calc((100vw-8rem)*16/9))] aspect-[9/16] flex items-center justify-center"
+        className="relative my-auto h-[min(calc(100svh-18.5rem),calc((100vw-2.5rem)*16/9),560px)] md:h-[min(calc(100svh-15.5rem),calc((100vw-16rem)*16/9),610px)] max-md:h-[min(calc(100svh-16.5rem),calc((100vw-2.5rem)*16/9))] [@media(max-height:500px)]:h-[min(52svh,calc((100vw-8rem)*16/9))] aspect-[9/16] flex items-center justify-center"
         style={
           prefersReducedMotion
             ? { opacity: windowOpacity }
