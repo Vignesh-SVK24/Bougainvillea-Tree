@@ -1,0 +1,15 @@
+node_modules/
+dist/
+originals/
+*.tsbuildinfo
+.env
+.env.*
+.agents/
+*.log
+qa_shots/
+tmp_*
+test-*
+playwright-report/
+test-results/
+public/bougainvilla video.mp4
+.DS_Store
