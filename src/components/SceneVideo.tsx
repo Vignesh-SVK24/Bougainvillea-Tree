@@ -4,6 +4,7 @@ import { AUDIO_MODE, MEDIA_PATHS } from '../config/media';
 import { handleGlassPointerMove } from '../utils/glassPointer';
 import { FadingVideo } from './FadingVideo';
 import { MuteIcon, PauseIcon, PlayIcon, ReplayIcon, VolumeIcon } from './Icons';
+import { BougainvilleaButtonSprig } from './plants';
 import { VideoNatureFrame } from './VideoNatureFrame';
 
 interface SceneVideoProps {
@@ -183,25 +184,27 @@ export const SceneVideo: React.FC<SceneVideoProps> = ({
             type="button"
             onClick={onPlaySound}
             onPointerMove={handleGlassPointerMove}
-            className="liquid-glass-strong glass-interactive focus-ring-gold rounded-full min-h-[48px] px-6 py-2 text-sm sm:text-base font-medium flex items-center gap-2 cursor-pointer"
+            className="liquid-glass-strong btn-bougainvillea glass-interactive focus-ring-gold rounded-full min-h-[48px] px-5 py-2 text-sm sm:text-base font-medium flex items-center gap-2 cursor-pointer"
           >
             <VolumeIcon className="w-4 h-4 text-[#e3b866]" />
             <span>{needsResume ? 'Resume sound' : 'Play sound'}</span>
+            <BougainvilleaButtonSprig flipX className="w-6 h-4 shrink-0" />
           </button>
         )}
 
         <nav
           aria-label="Video and audio controls"
           onPointerMove={handleGlassPointerMove}
-          className="liquid-glass rounded-full px-2.5 sm:px-3 pt-1 pb-1.5 flex flex-col items-center gap-1"
+          className="liquid-glass btn-bougainvillea rounded-full px-2.5 sm:px-3.5 pt-1 pb-1.5 flex flex-col items-center gap-1"
         >
-          <div className="flex items-center justify-center gap-1 sm:gap-2">
+          <div className="flex items-center justify-center gap-0.5 sm:gap-1.5">
+            <BougainvilleaButtonSprig className="w-5 h-3.5 sm:w-6 sm:h-4 shrink-0 ml-0.5 opacity-95" />
             <button
               type="button"
               onClick={onTogglePlayPause}
               aria-pressed={!isPlaying}
               aria-label={isPlaying ? 'Pause' : 'Play'}
-              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[48px] px-3.5 sm:px-4 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-2 cursor-pointer hover:bg-[#cfebd3]/10"
+              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[44px] px-2.5 sm:px-3.5 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer hover:bg-[#E8478F]/16"
             >
               {isPlaying ? (
                 <>
@@ -221,7 +224,7 @@ export const SceneVideo: React.FC<SceneVideoProps> = ({
               onClick={onToggleMute}
               aria-pressed={isMuted}
               aria-label={isMuted ? 'Unmute' : 'Mute'}
-              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[48px] px-3.5 sm:px-4 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-2 cursor-pointer hover:bg-[#cfebd3]/10"
+              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[44px] px-2.5 sm:px-3.5 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer hover:bg-[#E8478F]/16"
             >
               {isMuted ? (
                 <>
@@ -240,11 +243,12 @@ export const SceneVideo: React.FC<SceneVideoProps> = ({
               type="button"
               onClick={onReplay}
               aria-label="Replay"
-              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[48px] px-3.5 sm:px-4 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-2 cursor-pointer hover:bg-[#cfebd3]/10"
+              className="glass-interactive focus-ring-gold rounded-full min-h-[48px] min-w-[44px] px-2.5 sm:px-3.5 py-2 text-sm font-medium text-[#f5f0df] flex items-center justify-center gap-1.5 sm:gap-2 cursor-pointer hover:bg-[#E8478F]/16"
             >
               <ReplayIcon className="w-4 h-4" />
               <span>Replay</span>
             </button>
+            <BougainvilleaButtonSprig flipX className="w-5 h-3.5 sm:w-6 sm:h-4 shrink-0 mr-0.5 opacity-95" />
           </div>
 
           <div
@@ -252,7 +256,7 @@ export const SceneVideo: React.FC<SceneVideoProps> = ({
             className="w-[82%] h-[3px] rounded-full bg-[#cfebd3]/25 overflow-hidden"
           >
             <div
-              className="h-full bg-[#e3b866] transition-[width] duration-150 ease-linear"
+              className="h-full bg-gradient-to-r from-[#E8478F] via-[#F5A6C8] to-[#e3b866] transition-[width] duration-150 ease-linear"
               style={{ width: `${Math.round(audioProgress * 100)}%` }}
             />
           </div>

@@ -170,6 +170,24 @@
     transform: scale(var(--glass-scale-active));
   }
 
+  .btn-bougainvillea {
+    box-shadow:
+      0 6px 22px rgba(3, 12, 7, 0.4),
+      inset 0 1px 1.5px rgba(245, 166, 200, 0.28);
+  }
+
+  .btn-bougainvillea::before {
+    background: linear-gradient(
+      180deg,
+      rgba(245, 166, 200, 0.56) 0%,
+      rgba(232, 71, 143, 0.24) 22%,
+      rgba(207, 235, 211, 0) 44%,
+      rgba(207, 235, 211, 0) 60%,
+      rgba(92, 154, 69, 0.24) 82%,
+      rgba(245, 240, 223, 0.46) 100%
+    );
+  }
+
   .glass-shine::after {
     content: "";
     position: absolute;

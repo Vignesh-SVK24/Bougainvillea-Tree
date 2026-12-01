@@ -3,6 +3,7 @@ import { motion, useInView, useReducedMotion, type MotionValue } from 'motion/re
 import { handleGlassPointerMove } from '../utils/glassPointer';
 import { LeafIcon } from './Icons';
 import { BlurInText } from './BlurInText';
+import { SkipIntroButton } from './SkipIntroButton';
 
 interface SceneIntro3Props {
   onComplete?: () => void;
@@ -132,14 +133,7 @@ export const SceneIntro3: React.FC<SceneIntro3Props> = ({
       </motion.div>
 
       <div className="w-full max-w-5xl flex items-center justify-center pb-[max(0.5rem,env(safe-area-inset-bottom))]">
-        <button
-          type="button"
-          onClick={onSkipIntro}
-          onPointerMove={handleGlassPointerMove}
-          className="liquid-glass glass-interactive focus-ring-gold rounded-full min-h-[48px] px-5 py-2.5 text-sm font-medium cursor-pointer"
-        >
-          Skip intro
-        </button>
+        <SkipIntroButton onClick={onSkipIntro} />
       </div>
     </section>
   );

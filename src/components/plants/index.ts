@@ -10,4 +10,5 @@ export {
   BougainvilleaBloom,
   BougainvilleaBud,
   BougainvilleaLeaf,
+  BougainvilleaButtonSprig,
 } from './Bougainvillea';

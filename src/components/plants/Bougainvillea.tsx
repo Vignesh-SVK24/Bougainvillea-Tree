@@ -544,3 +544,51 @@ export const BougainvilleaVine: React.FC<{
     </svg>
   );
 };
+
+/**
+ * Compact bougainvillea flower-and-leaf sprig for glass buttons and control bars.
+ */
+export const BougainvilleaButtonSprig: React.FC<{
+  flipX?: boolean;
+  className?: string;
+}> = ({ flipX = false, className = 'w-6 h-4' }) => {
+  const uid = useId();
+  const gradId = `btn-sprig-${uid}`;
+  return (
+    <svg
+      viewBox="0 0 36 24"
+      className={className}
+      style={flipX ? { transform: 'scaleX(-1)' } : undefined}
+      fill="none"
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#5C9A45" />
+          <stop offset="100%" stopColor="#173F2A" />
+        </linearGradient>
+      </defs>
+      {/* Slender woody stem */}
+      <path d="M3 18 C11 15, 20 12, 30 9" stroke="#6B4A35" strokeWidth="1.6" strokeLinecap="round" />
+      {/* Pointed oval-to-heart veined leaves */}
+      <g transform="translate(11 16) rotate(-42)">
+        <path d="M0 0 C-4.2 -2, -5.5 -7.5, 0 -11.5 C5.5 -7.5, 4.2 -2, 0 0 Z" fill={`url(#${gradId})`} />
+        <path d="M0 -1 L0 -10" stroke="#CFEBD3" strokeOpacity="0.65" strokeWidth="0.65" strokeLinecap="round" />
+      </g>
+      <g transform="translate(23 12) rotate(132)">
+        <path d="M0 0 C-3.8 -1.8, -4.8 -6.8, 0 -10.5 C4.8 -6.8, 3.8 -1.8, 0 0 Z" fill={`url(#${gradId})`} />
+        <path d="M0 -1 L0 -9" stroke="#CFEBD3" strokeOpacity="0.6" strokeWidth="0.6" strokeLinecap="round" />
+      </g>
+      {/* Three-bract bougainvillea bloom + cream center */}
+      <g transform="translate(21 11)">
+        <path d="M0 1 C-4.2 -1.2, -5 -6, 0 -9.2 C5 -6, 4.2 -1.2, 0 1 Z" fill="#C2187A" transform="rotate(-118)" />
+        <path d="M0 1 C-4.5 -1.2, -5.4 -6.4, 0 -9.8 C5.4 -6.4, 4.5 -1.2, 0 1 Z" fill="#E8478F" transform="rotate(6)" />
+        <path d="M0 1 C-4 -1, -4.8 -5.8, 0 -8.8 C4.8 -5.8, 4 -1, 0 1 Z" fill="#F5A6C8" transform="rotate(126)" />
+        <circle cx="0" cy="-0.8" r="1.7" fill="#FFF4DC" />
+        <circle cx="-1.3" cy="1.1" r="1.2" fill="#FFF4DC" />
+      </g>
+      {/* Small bud */}
+      <path d="M29 9 C31 6.5, 33.5 6, 35 6.8 C33.5 9, 31 10, 29 9 Z" fill="#F26B4E" />
+    </svg>
+  );
+};
