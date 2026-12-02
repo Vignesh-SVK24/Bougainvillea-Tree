@@ -12,4 +12,5 @@ test-*
 playwright-report/
 test-results/
 public/bougainvilla video.mp4
+public/media/bougainvilla video.mp4.MOV
 .DS_Store

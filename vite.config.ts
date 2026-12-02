@@ -4,7 +4,10 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-const EXCLUDED_PUBLIC_FILES = ['bougainvilla video.mp4'];
+const EXCLUDED_PUBLIC_FILES = [
+  'bougainvilla video.mp4',
+  'media/bougainvilla video.mp4.MOV',
+];
 
 function excludeUnusedPublicAssets(): Plugin {
   let outDir = 'dist';
