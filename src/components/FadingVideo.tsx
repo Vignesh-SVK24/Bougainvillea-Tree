@@ -95,6 +95,15 @@ export const FadingVideo: React.FC<FadingVideoProps> = ({
       style={{ WebkitTouchCallout: 'none' }}
       onContextMenu={(e) => e.preventDefault()}
     >
+      <img
+        src={MEDIA_PATHS.poster}
+        alt=""
+        aria-hidden="true"
+        className={`absolute inset-0 w-full h-full object-contain pointer-events-none transition-opacity duration-[500ms] ease-out ${
+          ready ? 'opacity-0' : 'opacity-100'
+        }`}
+      />
+
       <canvas
         ref={posterCanvasRef}
         aria-hidden="true"
